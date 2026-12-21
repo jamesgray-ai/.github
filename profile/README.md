@@ -1,23 +1,20 @@
 # JamesGray.AI
 
-Teaching professionals to build AI systems, not just use them.
+Hands-On AI for Business. Master AI. Master yourself. Build what matters.
 
-## Hands-on AI Cookbook
+JamesGray.AI is where James Gray teaches hands-on AI to leaders and professionals: live cohort courses and workshops on Maven, private programs for teams, and 1:1 coaching.
 
-Curated AI knowledge for builders — practical guides, patterns, ready-made tools, and structured courses to help you apply AI faster and accelerate business impact.
+## Hands-On AI Playbook
 
-[Browse the Cookbook →](https://handsonai.info/)
+Practical guides, patterns and ready-made tools for putting AI to work in your business. [Browse the Playbook →](https://handsonai.info/)
 
-### Courses
+## Courses
 
-- **[Claude & Claude Code for Builders](https://maven.com/james-gray/claude)** — Transform from a Claude user into a Claude builder. 5 weeks, hands-on, cohort-based.
-- **[Agentic AI for Leaders](https://maven.com/james-gray/hands-on-ai-for-leaders)** — A hands-on program for leaders who need to understand AI capabilities through building. No coding required.
-
----
+- **[Hands-on Agentic AI for Leaders](https://maven.com/james-gray)**: 4 weeks, live and hands-on. No coding required.
+- **[Claude for Leaders: Accelerate Your Business](https://maven.com/james-gray)**: 5 weeks, live and hands-on.
 
 ## About James Gray
 
-UC Berkeley AI instructor and former CIO/CPO with 10 years at Microsoft. Has trained 5,000+ executives globally in AI systems and operations.
+Berkeley AI Instructor and Certified Coach. Co-founder of the Open Intelligence Network.
 
-- [Maven Profile](https://maven.com/james-gray)
-- [LinkedIn](https://linkedin.com/in/jamesgray)
+- [Website](https://jamesgray.ai) · [Maven profile](https://maven.com/james-gray) · [LinkedIn](https://linkedin.com/in/jamesgray)
